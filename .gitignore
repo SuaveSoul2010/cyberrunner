@@ -1,0 +1,48 @@
+# colcon / ROS 2 build artifacts (any level)
+build/
+install/
+log/
+
+# Training runs, simulator output, recordings
+cyberrunner_ws/cyberrunner_logs/
+cyberrunner_ws/sim_out/
+*.mp4
+*.avi
+*.bag
+*.db3
+*.mcap
+MUJOCO_LOG.TXT
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+dist/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Docs build (mkdocs)
+site/
+
+# CMake / IDE / editor
+cmake-build-*/
+.idea/
+.vscode/
+*.swp
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Secrets / local config
+.env
+.env.*

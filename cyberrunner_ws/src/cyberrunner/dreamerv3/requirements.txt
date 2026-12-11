@@ -1,0 +1,12 @@
+cloudpickle
+crafter
+gym==0.23.0
+jax
+jaxlib
+numpy
+optax
+rich
+ruamel.yaml<0.18.0
+tensorflow-cpu
+tensorflow_probability
+numpy==1.26.4
